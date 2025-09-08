@@ -113,3 +113,31 @@ Wrap at 72 characters per line.
 - [ ] Is the commit message clear and descriptive?
 - [ ] Does it follow the naming convention?
 - [ ] Would a new team member understand what this commit does?
+
+## Pull Request Guidelines
+
+**Title Requirements:**
+- Capitalize the type (Feature, Fix, Refactor, etc.)
+- Include ticket number in parentheses
+- Use a clear, descriptive summary
+- Keep titles concise but informative
+
+**Template Structure:**
+The repository already has a pull request template. Make sure to:
+- Link the correct issue ticket using "Resolves #TICKET_NUMBER"
+- Provide clear descriptions in the Features section
+- Include relevant screenshots for UI changes
+- Fill out all applicable sections (Notes, Usage, TODO)
+- Remove sections that don't apply to your changes
+
+**Review Best Practices:**
+- Ensure your branch name matches your PR title format
+- Link related issues and tickets
+- Provide context for reviewers in the description
+- Include both mobile and desktop screenshots when applicable
+- Test your changes thoroughly before requesting review
+
+### PR Title and Branch Alignment
+Your PR title should align with your branch name:
+- Branch: `feat/123-user-authentication`
+- PR Title: `Feature (123): Add user authentication with JWT tokens`
