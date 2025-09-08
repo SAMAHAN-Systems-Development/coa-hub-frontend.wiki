@@ -1,4 +1,4 @@
-### Welcome to the COA Hub wiki!
+**Welcome to the COA Hub wiki!**
 
 This page will serve as the landing page for the other documentations prepared for this project. Be sure to check each one in order to align yourself with the proper code documentation, development, and structure.
 
